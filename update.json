@@ -16,8 +16,8 @@
   },
   "notification": {
     "text": {
-      "en": "Version 1.0.1 is out. Open the app to see details and download it.",
-      "fa": "نسخه 1.0.1 منتشر شد. برای مشاهده جزئیات و دانلود، برنامه را باز کنید."
+      "en": "Version 1.0.0 is out. Open the app to see details and download it.",
+      "fa": "نسخه 1.0.0 منتشر شد. برای مشاهده جزئیات و دانلود، برنامه را باز کنید."
     },
     "title": {
       "en": "PS Music update available",
@@ -33,5 +33,5 @@
     "fa": "نسخه جدید PS Music منتشر شد"
   },
   "versionCode": 1,
-  "versionName": "1.0.1"
+  "versionName": "1.0.0"
 }
