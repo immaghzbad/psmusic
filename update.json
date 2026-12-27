@@ -1,33 +1,31 @@
 {
   "app": "PS Music",
-  "downloadUrl": "https://github.com/immaghzbad/psmusic/releases/download/1.0.1-beta/PSMusic.1.0.1.universal.apk",
+  "downloadUrl": "https://github.com/immaghzbad/psmusic/releases/download/1.0.2-beta/PSMusic-1.0.2-universal.apk",
   "forced": false,
   "notes": {
     "en": [
-      "Scheduled playback",
-      "Advanced sleep timer",
-      "Change or remove song covers",
-      "More complete song information editing",
-      "Support for more audio formats",
-      "Repeat count for each song",
-      "Keep playing while using the camera",
-      "Audio permission and responsive layout fixes"
+      "Much faster scrolling and searching in large music libraries",
+      "Lighter cover loading and lower memory use",
+      "Fixed playback stopping in the background on some phones",
+      "Pausing while the app is open keeps notification controls available",
+      "If the app is closed while paused, playback controls remain available for 20 minutes",
+      "Added a Stop action to the playback notification",
+      "Improved stability of lyrics, song information, cover editing, sleep timer, and scheduled playback"
     ],
     "fa": [
-      "پخش زمان‌بندی‌شده",
-      "تایمر خواب پیشرفته",
-      "تغییر یا حذف کاور آهنگ",
-      "ویرایش کامل‌تر اطلاعات آهنگ",
-      "پشتیبانی از فرمت‌های صوتی بیشتر",
-      "تعداد تکرار برای هر آهنگ",
-      "ادامه پخش هنگام استفاده از دوربین",
-      "اصلاح دسترسی صوتی و نمایش ریسپانسیو"
+      "اسکرول و جست‌وجو در کتابخانه‌های بزرگ خیلی روان‌تر شد",
+      "بارگذاری کاورها سبک‌تر و مصرف حافظه کمتر شد",
+      "مشکل قطع‌شدن پخش در پس‌زمینه روی بعضی گوشی‌ها برطرف شد",
+      "وقتی برنامه بازه و آهنگ رو متوقف می‌کنید، دکمه‌های اعلان باقی می‌مونن",
+      "اگه برنامه بسته باشه و آهنگ متوقف بشه، کنترل‌های پخش تا ۲۰ دقیقه باقی می‌مونن",
+      "دکمه بستن به اعلان پخش اضافه شد",
+      "پایداری متن آهنگ، اطلاعات فایل، ویرایش کاور، تایمر خواب و پخش زمان‌بندی‌شده بهتر شد"
     ]
   },
   "notification": {
     "text": {
-      "en": "Version 1.0.1 is out. Open the app to see details and download it.",
-      "fa": "نسخه 1.0.1 منتشر شد. برای مشاهده جزئیات و دانلود، برنامه را باز کنید."
+      "en": "Version 1.0.2 is out. Open the app to see details and download it.",
+      "fa": "نسخه 1.0.2 منتشر شد. برای مشاهده جزئیات و دانلود، برنامه را باز کنید."
     },
     "title": {
       "en": "PS Music update available",
@@ -36,12 +34,12 @@
   },
   "package": "com.ps.musicplayer",
   "publishedAt": "2026-12-27",
-  "releaseUrl": "https://github.com/immaghzbad/psmusic/releases/tag/1.0.1-beta",
+  "releaseUrl": "https://github.com/immaghzbad/psmusic/releases/tag/1.0.2-beta",
   "schema": 1,
   "title": {
     "en": "A new version of PS Music is available",
     "fa": "نسخه جدید PS Music منتشر شد"
   },
-  "versionCode": 2,
-  "versionName": "1.0.1"
+  "versionCode": 3,
+  "versionName": "1.0.2"
 }
